@@ -1,0 +1,1 @@
+Copy vm02-ca.crt into this folder.

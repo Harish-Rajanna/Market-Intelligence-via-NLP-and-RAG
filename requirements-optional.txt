@@ -1,0 +1,10 @@
+# Optional libraries. Each has a built-in fallback, so a failed install never stops the app.
+# Install one per line if one fails:  pip install "chromadb>=0.5"
+# Then check them:  python -m equitypulse backends
+# These are minimum versions; run "pip freeze" after a good run to pin what you tested.
+# Tested with Python 3.13: langgraph 1.2.24, chromadb 1.5.9, FlashRank 0.2.10 (code path only), opentelemetry-sdk 1.45.2.
+langgraph>=0.2
+chromadb>=0.5
+flashrank>=0.2
+opentelemetry-sdk>=1.20
+# opentelemetry-exporter-otlp-proto-http>=1.20   # only if you set EP_OTEL_ENDPOINT

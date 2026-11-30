@@ -1,0 +1,17 @@
+# FILE: .gitignore - keeps secrets, data and generated files out of the Git repository.
+.env
+certs/*.crt
+data/annual/*
+!data/annual/README.txt
+data/index/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+# Only the final reports in results/ are committed; caches, sessions, traces and archives stay local.
+results/*
+!results/EVALUATION_REPORT.md
+!results/RETRIEVAL_REPORT.md
+!results/SAFETY_REPORT.md
+!results/trace_dashboard.html
+!results/eval_runs.jsonl

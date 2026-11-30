@@ -1,0 +1,7 @@
+# FILE: .dockerignore - files never copied into the container image.
+.env
+.venv
+results
+data
+__pycache__
+.git

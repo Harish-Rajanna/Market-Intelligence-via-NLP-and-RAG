@@ -1,0 +1,12 @@
+# FILE: docker-compose.yml - run with: docker compose up --build
+# First build the index once: docker compose run --rm app python -m equitypulse ingest
+services:
+  app:
+    build: .
+    ports: ["127.0.0.1:8501:8501"]
+    env_file: .env
+    volumes:
+      - ./.env:/app/.env:ro
+      - ./certs:/app/certs:ro
+      - ./data:/app/data
+      - ./results:/app/results
