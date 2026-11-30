@@ -1,0 +1,2 @@
+# FILE: .gitattributes - PDFs are binary; never convert their line endings.
+*.pdf binary

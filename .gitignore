@@ -3,6 +3,7 @@
 certs/*.crt
 data/annual/*
 !data/annual/README.txt
+!data/annual/*_annual.pdf
 data/index/
 .venv/
 venv/
